@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="学习地图：按学习顺序分轨列出全部资源" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
 <rect width="900" height="520" rx="14" fill="#fcfcfb" stroke="#e6e6e4"/>
 <text x="26" y="42" font-size="17" font-weight="650" fill="#1c1c1c">学习地图</text>
-<text x="26" y="64" font-size="12.5" fill="#6b6b6b">按轨道分组，组内从左到右是建议阅读顺序 · 全部 21 份资源</text>
+<text x="26" y="64" font-size="12.5" fill="#6b6b6b">按轨道分组，组内从左到右是建议阅读顺序 · 全部 22 份资源</text>
 <line x1="26" y1="80" x2="874" y2="80" stroke="#efefec"/>
 <circle cx="31" cy="122.0" r="3.5" fill="#2f6df6"/>
 <text x="42" y="126.5" font-size="12.5" font-weight="600" fill="#1c1c1c">认识芯片</text>
@@ -85,6 +85,10 @@
 <circle cx="577.3" cy="338.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
 <text x="577.3" y="341.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">3</text>
 <text x="590.3" y="342.2" font-size="11.5" fill="#1c1c1c">nano-kpu</text>
+<rect x="660.9" y="324" width="96.9" height="28" rx="14" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+<circle cx="675.9" cy="338.0" r="7.5" fill="#cf222e" fill-opacity="0.16"/>
+<text x="675.9" y="341.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#cf222e">4</text>
+<text x="688.9" y="342.2" font-size="11.5" fill="#1c1c1c">Coral NPU</text>
 <circle cx="31" cy="392.0" r="3.5" fill="#1a7f64"/>
 <text x="42" y="396.5" font-size="12.5" font-weight="600" fill="#1c1c1c">验证与工具</text>
 <rect x="188.0" y="378" width="90.6" height="28" rx="14" fill="#ffffff" stroke="#1a7f64" stroke-opacity="0.45"/>

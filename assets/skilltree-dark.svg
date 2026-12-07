@@ -18,11 +18,12 @@
 <text x="205.4" y="44" text-anchor="middle" font-size="11.5" font-weight="650" fill="#e9e9e7">AI 芯片</text>
 <text x="156.3" y="61" font-size="10.0" fill="#e9e9e7">AI 加速器</text>
 <text x="156.3" y="72.5" font-size="9.2" fill="#a6a6a6">nano-kpu</text>
-<text x="156.3" y="89.5" font-size="10.0" fill="#e9e9e7">GPU 编程</text>
-<text x="156.3" y="101.0" font-size="9.2" fill="#a6a6a6">CUDA Programming</text>
-<text x="156.3" y="112.5" font-size="9.2" fill="#a6a6a6">Guide</text>
-<text x="156.3" y="124.0" font-size="9.2" fill="#a6a6a6">Modern GPU</text>
-<text x="156.3" y="135.5" font-size="9.2" fill="#a6a6a6">Programming</text>
+<text x="156.3" y="84.0" font-size="9.2" fill="#a6a6a6">Coral NPU</text>
+<text x="156.3" y="101.0" font-size="10.0" fill="#e9e9e7">GPU 编程</text>
+<text x="156.3" y="112.5" font-size="9.2" fill="#a6a6a6">CUDA Programming</text>
+<text x="156.3" y="124.0" font-size="9.2" fill="#a6a6a6">Guide</text>
+<text x="156.3" y="135.5" font-size="9.2" fill="#a6a6a6">Modern GPU</text>
+<text x="156.3" y="147.0" font-size="9.2" fill="#a6a6a6">Programming</text>
 <rect x="270.6" y="24" width="114.3" height="156" rx="9" fill="#1b1b1d" stroke="#b18aff" stroke-opacity="0.40"/>
 <rect x="270.6" y="24" width="114.3" height="3.5" rx="1.8" fill="#b18aff" fill-opacity="0.85"/>
 <text x="327.7" y="44" text-anchor="middle" font-size="11.5" font-weight="650" fill="#e9e9e7">验证</text>
@@ -84,5 +85,5 @@
 <line x1="450.0" y1="361.5" x2="450.0" y2="331.5" stroke="#3c3c43" stroke-width="1.3"/>
 <rect x="373.9" y="361.5" width="152.1" height="34" rx="17.0" fill="#e9e9e7"/>
 <text x="450.0" y="382.9" text-anchor="middle" font-size="13" font-weight="700" fill="#101011">IC 芯片设计技术栈</text>
-<text x="26" y="422" font-size="10.5" fill="#8c8c8c">共 21 份资源 · 灰色「待补充」= 该技能还没有收录资源　·　70asunflower.github.io/ic-chip-design-learning</text>
+<text x="26" y="422" font-size="10.5" fill="#8c8c8c">共 22 份资源 · 灰色「待补充」= 该技能还没有收录资源　·　70asunflower.github.io/ic-chip-design-learning</text>
 </svg>

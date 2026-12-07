@@ -93,6 +93,7 @@ ROADMAP = [
         "0-Resources/5-Courses-Tutorials/cuda-programming-guide.md",
         "0-Resources/5-Courses-Tutorials/mlc-modern-gpu-programming.md",
         "0-Resources/4-OpenSource-Projects/nano-kpu.md",
+        "0-Resources/4-OpenSource-Projects/coral-npu.md",
     ]},
     {"track": "验证与工具", "items": [
         "0-Resources/3-EDA-Tools/wave-mcp.md",
@@ -395,7 +396,8 @@ SKILLTREE = {
         ]},
         {"name": "AI 芯片", "skills": [
             {"name": "AI 加速器", "items": [
-                "0-Resources/4-OpenSource-Projects/nano-kpu.md"]},
+                "0-Resources/4-OpenSource-Projects/nano-kpu.md",
+                "0-Resources/4-OpenSource-Projects/coral-npu.md"]},
             {"name": "GPU 编程", "items": [
                 "0-Resources/5-Courses-Tutorials/cuda-programming-guide.md",
                 "0-Resources/5-Courses-Tutorials/mlc-modern-gpu-programming.md"]},

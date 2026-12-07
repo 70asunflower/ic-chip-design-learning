@@ -56,7 +56,7 @@
 
 **AI 芯片**
 
-- AI 加速器 — [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md)
+- AI 加速器 — [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) · [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md)
 - GPU 编程 — [CUDA Programming Guide](0-Resources/5-Courses-Tutorials/cuda-programming-guide.md) · [Modern GPU Programming For MLSys](0-Resources/5-Courses-Tutorials/mlc-modern-gpu-programming.md)
 
 **验证**
@@ -136,6 +136,7 @@
 - [CUDA Programming Guide](0-Resources/5-Courses-Tutorials/cuda-programming-guide.md) — NVIDIA 官方 GPU 并行编程模型文档
 - [Modern GPU Programming For MLSys](0-Resources/5-Courses-Tutorials/mlc-modern-gpu-programming.md) — MLC.ai/CMU 出品：Blackwell GPU Kernel 实战（TMA/Warp Spec/FlashAttention 4）
 - [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) — MoonshotAI：Kimi-K3 全流程设计的推理芯片 RTL（KDA 线性注意力 + MLA + MoE，int4），带完整仿真与综合流程
+- [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md) — Google 开源的 RISC-V NPU IP：标量+向量(RVV 1.0)+矩阵三核，Apache 2.0，面向毫瓦级 always-on 边缘 AI，含 MLIR/IREE 工具链
 
 **6. 验证与工具**
 
@@ -189,6 +190,7 @@
 - [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md) — 达摩院 RISC-V 开源生态，OpenC910/C906/E906 + wujian100 SoC
 - [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) — MoonshotAI：Kimi-K3 全流程设计的推理芯片 RTL（KDA 线性注意力 + MLA + MoE，int4），带完整仿真与综合流程
 - [HiEq · Layout 裸片图库](0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md) — 222 张处理器 die shot（25 家厂商、标注工艺节点），在线浏览与原图下载
+- [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md) — Google 开源的 RISC-V NPU IP：标量+向量(RVV 1.0)+矩阵三核，Apache 2.0，面向毫瓦级 always-on 边缘 AI，含 MLIR/IREE 工具链
 - [📄 Open Source Projects Index](0-Resources/4-OpenSource-Projects/README.md)
 
 </details>
@@ -415,6 +417,7 @@ ic-chip-design-learning/
 
 | Date       | Content                                       |
 |------------|-----------------------------------------------|
+| 2026-12-07 | Added Coral NPU — Google 开源 RISC-V NPU IP（标量+向量 RVV 1.0+矩阵三核，Apache 2.0，含 MLIR/IREE 工具链） |
 | 2026-11-20 | Added RISC-V 规范库 — RISC-V International 官方批准规范汇总站（ISA/Profiles/平台/软件，HTML+PDF），填补 6-Industry-Standards 分类 |
 | 2026-11-19 | Added xv6-riscv + xv6-riscv Book — MIT 6.1810 教学操作系统源码与配套教材（Unix v6 的 RISC-V 重实现） |
 | 2026-10-31 | Added wave-mcp — 腾讯开源波形调试 MCP Server（37 工具 / FST 直读 / X 态追踪 / pass-fail diff），填补 3-EDA-Tools 分类 |

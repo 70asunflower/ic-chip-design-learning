@@ -31,6 +31,7 @@ Quick-lookup index for all collected resources.
 | [XUANTIE-RV 玄铁](4-OpenSource-Projects/xuantie-rv.md) | `#risc-v #processor #verilog #soc #alibaba #open-source` | 2026-05-29 |
 | [nano-kpu](4-OpenSource-Projects/nano-kpu.md) | `#rtl #verilog #inference-chip #accelerator #moe #mla #linear-attention #quantization #open-source-eda #ai-designed #open-source` | 2026-09-16 |
 | [HiEq · Layout 裸片图库](4-OpenSource-Projects/hieq-dieshot-gallery.md) | `#dieshot #layout #intel #amd #apple-silicon #gpu #qualcomm #hisilicon #semiconductor #reference` | 2026-09-27 |
+| [Coral NPU（Google 开源 RISC-V NPU）](4-OpenSource-Projects/coral-npu.md) | `#risc-v #npu #accelerator #edge-ai #open-source #vector #mlir #verilog` | 2026-12-07 |
 
 ## Courses & Tutorials
 
