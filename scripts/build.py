@@ -82,6 +82,7 @@ ROADMAP = [
         "0-Resources/6-Industry-Standards/riscv-specifications-library.md",
     ]},
     {"track": "处理器设计", "items": [
+        "0-Resources/5-Courses-Tutorials/fpga4fun.md",
         "0-Resources/4-OpenSource-Projects/basic-verilog.md",
         "0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md",
         "0-Resources/5-Courses-Tutorials/xv6-riscv.md",
@@ -89,6 +90,7 @@ ROADMAP = [
         "0-Resources/5-Courses-Tutorials/riscv-vector-primer.md",
         "0-Resources/4-OpenSource-Projects/neorv32.md",
         "0-Resources/4-OpenSource-Projects/xuantie-rv.md",
+        "0-Resources/4-OpenSource-Projects/opencores.md",
     ]},
     {"track": "AI 芯片与 GPU", "items": [
         "0-Resources/5-Courses-Tutorials/cuda-programming-guide.md",
@@ -98,6 +100,7 @@ ROADMAP = [
     ]},
     {"track": "验证与工具", "items": [
         "0-Resources/3-EDA-Tools/wave-mcp.md",
+        "0-Resources/3-EDA-Tools/wavedrom.md",
         "0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md",
     ]},
     {"track": "周边知识", "items": [
@@ -386,7 +389,9 @@ SKILLTREE = {
     "branches": [
         {"name": "数字设计", "skills": [
             {"name": "RTL / HDL", "items": [
+                "0-Resources/5-Courses-Tutorials/fpga4fun.md",
                 "0-Resources/4-OpenSource-Projects/basic-verilog.md",
+                "0-Resources/4-OpenSource-Projects/opencores.md",
                 "0-Resources/4-OpenSource-Projects/neorv32.md",
                 "0-Resources/4-OpenSource-Projects/xuantie-rv.md"]},
             {"name": "RISC-V 实现", "items": [
@@ -407,6 +412,8 @@ SKILLTREE = {
         {"name": "验证", "skills": [
             {"name": "波形调试", "items": [
                 "0-Resources/3-EDA-Tools/wave-mcp.md"]},
+            {"name": "时序图绘制", "items": [
+                "0-Resources/3-EDA-Tools/wavedrom.md"]},
             {"name": "形式验证 / UVM", "items": []},
         ]},
         {"name": "物理设计", "skills": [

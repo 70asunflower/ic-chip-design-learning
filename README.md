@@ -50,7 +50,7 @@
 
 **数字设计**
 
-- RTL / HDL — [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) · [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) · [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md)
+- RTL / HDL — [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) · [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) · [OpenCores（开源 gateware IP 核社区）](0-Resources/4-OpenSource-Projects/opencores.md) · [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) · [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md)
 - RISC-V 实现 — [一生一芯（One Student One Chip）](0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md) · [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) · [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md)
 - 向量扩展 RVV — [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md)
 
@@ -62,6 +62,7 @@
 **验证**
 
 - 波形调试 — [wave-mcp](0-Resources/3-EDA-Tools/wave-mcp.md)
+- 时序图绘制 — [WaveDrom（在线数字时序图编辑器）](0-Resources/3-EDA-Tools/wavedrom.md)
 - 形式验证 / UVM — _待补充_
 
 **物理设计**
@@ -124,6 +125,7 @@
 
 **4. 处理器设计**
 
+- [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) — 动手向 FPGA 教程站：从点亮 LED 到 PCI Express，几十个 Verilog 实战项目（VGA/DDS/SDRAM/软核 CPU）
 - [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) — pConst 的 Verilog/SystemVerilog 可综合模块集：FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，带例化模板与 testbench
 - [一生一芯（One Student One Chip）](0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md) — 中科院计算所 RISC-V 处理器芯片全流程设计培养计划，免费流片
 - [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) — MIT PDOS 出品的 RISC-V 教学操作系统，Unix v6 的 ANSI C 重实现，配套 6.1810 课程，10.8k 星
@@ -131,6 +133,7 @@
 - [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md) — 面向架构师/编译器/边缘 AI 开发者的 RVV 实践指南，延伸 Matrix Extension
 - [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) — 纯 VHDL RISC-V SoC，支持 6 大 FPGA 厂商 + ASIC 流片
 - [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md) — 达摩院 RISC-V 开源生态，OpenC910/C906/E906 + wujian100 SoC
+- [OpenCores（开源 gateware IP 核社区）](0-Resources/4-OpenSource-Projects/opencores.md) — 1999 年至今的开源 gateware IP 核社区：1294 个项目（I2C/Ethernet/CAN/USB 等），39 万注册用户的 IP 共享平台
 
 **5. AI 芯片与 GPU**
 
@@ -142,6 +145,7 @@
 **6. 验证与工具**
 
 - [wave-mcp](0-Resources/3-EDA-Tools/wave-mcp.md) — 腾讯开源波形调试 MCP：只读波形 + RTL，给 AI Agent 37 个工具（值/X 态追踪、pass/fail diff、浏览器波形），免 License
+- [WaveDrom（在线数字时序图编辑器）](0-Resources/3-EDA-Tools/wavedrom.md) — 用 WaveJSON 文本画数字时序图 / 寄存器位域 / 逻辑原理图的开源在线编辑器，可导出 SVG，MIT 许可
 - [HiEq · Layout 裸片图库](0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md) — 222 张处理器 die shot（25 家厂商、标注工艺节点），在线浏览与原图下载
 
 **7. 周边知识**
@@ -180,6 +184,7 @@
 <summary>3-EDA Tools</summary>
 
 - [wave-mcp](0-Resources/3-EDA-Tools/wave-mcp.md) — 腾讯开源波形调试 MCP：只读波形 + RTL，给 AI Agent 37 个工具（值/X 态追踪、pass/fail diff、浏览器波形），免 License
+- [WaveDrom（在线数字时序图编辑器）](0-Resources/3-EDA-Tools/wavedrom.md) — 用 WaveJSON 文本画数字时序图 / 寄存器位域 / 逻辑原理图的开源在线编辑器，可导出 SVG，MIT 许可
 - [📄 EDA Tools Index](0-Resources/3-EDA-Tools/README.md)
 
 </details>
@@ -192,6 +197,7 @@
 - [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) — MoonshotAI：Kimi-K3 全流程设计的推理芯片 RTL（KDA 线性注意力 + MLA + MoE，int4），带完整仿真与综合流程
 - [HiEq · Layout 裸片图库](0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md) — 222 张处理器 die shot（25 家厂商、标注工艺节点），在线浏览与原图下载
 - [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md) — Google 开源的 RISC-V NPU IP：标量+向量(RVV 1.0)+矩阵三核，Apache 2.0，面向毫瓦级 always-on 边缘 AI，含 MLIR/IREE 工具链
+- [OpenCores（开源 gateware IP 核社区）](0-Resources/4-OpenSource-Projects/opencores.md) — 1999 年至今的开源 gateware IP 核社区：1294 个项目（I2C/Ethernet/CAN/USB 等），39 万注册用户的 IP 共享平台
 - [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) — pConst 的 Verilog/SystemVerilog 可综合模块集：FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，带例化模板与 testbench
 - [📄 Open Source Projects Index](0-Resources/4-OpenSource-Projects/README.md)
 
@@ -208,6 +214,7 @@
 - [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md) — 面向架构师/编译器/边缘 AI 开发者的 RVV 实践指南，延伸 Matrix Extension
 - [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md) — Russ Cox 等著的操作系统教材，逐章拆解 xv6-riscv 源码，MIT 6.828/6.1810 指定用书，在线免费读
 - [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) — MIT PDOS 出品的 RISC-V 教学操作系统，Unix v6 的 ANSI C 重实现，配套 6.1810 课程，10.8k 星
+- [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) — 动手向 FPGA 教程站：从点亮 LED 到 PCI Express，几十个 Verilog 实战项目（VGA/DDS/SDRAM/软核 CPU）
 - [📄 Courses & Tutorials Index](0-Resources/5-Courses-Tutorials/README.md)
 
 </details>
@@ -419,6 +426,9 @@ ic-chip-design-learning/
 
 | Date       | Content                                       |
 |------------|-----------------------------------------------|
+| 2026-12-19 | Added WaveDrom — 开源在线时序图 / 寄存器位域 / 逻辑原理图编辑器（WaveJSON，MIT，3.5k★） |
+| 2026-12-19 | Added fpga4fun — 动手向 FPGA 教程站：从点灯到 PCIe 的几十个 Verilog 实战项目 |
+| 2026-12-19 | Added OpenCores — 1999 年至今的开源 gateware IP 核社区（1294 个项目、39 万注册用户） |
 | 2026-12-19 | Added basic_verilog — pConst 的 Verilog/SystemVerilog 可综合模块集（FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，CC BY-SA 4.0） |
 | 2026-12-07 | Added Coral NPU — Google 开源 RISC-V NPU IP（标量+向量 RVV 1.0+矩阵三核，Apache 2.0，含 MLIR/IREE 工具链） |
 | 2026-11-20 | Added RISC-V 规范库 — RISC-V International 官方批准规范汇总站（ISA/Profiles/平台/软件，HTML+PDF），填补 6-Industry-Standards 分类 |

@@ -13,6 +13,7 @@ Online courses, tutorials, and lecture series.
 | [RISC-V Vector Primer (RVV 1.0 指南)](riscv-vector-primer.md) | 面向架构师/编译器/边缘 AI 开发者的 RVV 实践指南，延伸 Matrix Extension | 2026-08-23 |
 | [xv6-riscv Book（教学操作系统教材）](xv6-riscv-book.md) | Russ Cox 等著的操作系统教材，逐章拆解 xv6-riscv 源码，MIT 6.828/6.1810 指定用书，在线免费读 | 2026-11-19 |
 | [xv6-riscv（MIT 教学操作系统）](xv6-riscv.md) | MIT PDOS 出品的 RISC-V 教学操作系统，Unix v6 的 ANSI C 重实现，配套 6.1810 课程，10.8k 星 | 2026-11-19 |
+| [fpga4fun（FPGA 实战教程站）](fpga4fun.md) | 动手向 FPGA 教程站：从点亮 LED 到 PCI Express，几十个 Verilog 实战项目（VGA/DDS/SDRAM/软核 CPU） | 2026-12-19 |
 <!-- BUILD:TABLE:END -->
 
 _表格由 `scripts/build.py` 从各课程 `.md` 的 frontmatter 生成，不要手改。_

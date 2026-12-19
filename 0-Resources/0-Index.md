@@ -22,6 +22,7 @@ Quick-lookup index for all collected resources.
 | Resource | Tags | Date |
 |----------|------|------|
 | [wave-mcp](3-EDA-Tools/wave-mcp.md) | `#verification #ai-agent #tencent #open-source` | 2026-10-31 |
+| [WaveDrom（在线数字时序图编辑器）](3-EDA-Tools/wavedrom.md) | `#wavedrom #eda #documentation #diagram #open-source` | 2026-12-19 |
 
 ## Open Source Projects
 
@@ -32,6 +33,7 @@ Quick-lookup index for all collected resources.
 | [nano-kpu](4-OpenSource-Projects/nano-kpu.md) | `#rtl #verilog #inference-chip #accelerator #moe #mla #linear-attention #quantization #open-source-eda #ai-designed #open-source` | 2026-09-16 |
 | [HiEq · Layout 裸片图库](4-OpenSource-Projects/hieq-dieshot-gallery.md) | `#dieshot #layout #intel #amd #apple-silicon #gpu #qualcomm #hisilicon #semiconductor #reference` | 2026-09-27 |
 | [Coral NPU（Google 开源 RISC-V NPU）](4-OpenSource-Projects/coral-npu.md) | `#risc-v #npu #accelerator #edge-ai #open-source #vector #mlir #verilog` | 2026-12-07 |
+| [OpenCores（开源 gateware IP 核社区）](4-OpenSource-Projects/opencores.md) | `#open-source #ip-core #community #repository` | 2026-12-19 |
 | [basic_verilog（Verilog/SystemVerilog 可综合模块集）](4-OpenSource-Projects/basic-verilog.md) | `#verilog #systemverilog #rtl #fpga #open-source` | 2026-12-19 |
 
 ## Courses & Tutorials
@@ -46,6 +48,7 @@ Quick-lookup index for all collected resources.
 | [RISC-V Vector Primer (RVV 1.0 指南)](5-Courses-Tutorials/riscv-vector-primer.md) | `#risc-v #vector #computer-architecture #compiler #kernel #ai` | 2026-08-23 |
 | [xv6-riscv Book（教学操作系统教材）](5-Courses-Tutorials/xv6-riscv-book.md) | `#risc-v #operating-system #book #education #mit` | 2026-11-19 |
 | [xv6-riscv（MIT 教学操作系统）](5-Courses-Tutorials/xv6-riscv.md) | `#risc-v #operating-system #teaching #c #open-source #mit` | 2026-11-19 |
+| [fpga4fun（FPGA 实战教程站）](5-Courses-Tutorials/fpga4fun.md) | `#fpga #verilog #tutorial #education #beginner` | 2026-12-19 |
 
 ## Industry Standards
 

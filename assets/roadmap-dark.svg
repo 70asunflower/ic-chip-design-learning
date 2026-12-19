@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="558" viewBox="0 0 900 558" role="img" aria-label="学习地图：按学习顺序分轨列出全部资源" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
 <rect width="900" height="558" rx="14" fill="#101011" stroke="#2c2c30"/>
 <text x="26" y="42" font-size="17" font-weight="650" fill="#e9e9e7">学习地图</text>
-<text x="26" y="64" font-size="12.5" fill="#a6a6a6">按轨道分组，组内从左到右是建议阅读顺序 · 全部 23 份资源</text>
+<text x="26" y="64" font-size="12.5" fill="#a6a6a6">按轨道分组，组内从左到右是建议阅读顺序 · 全部 26 份资源</text>
 <line x1="26" y1="80" x2="874" y2="80" stroke="#232327"/>
 <circle cx="31" cy="122.0" r="3.5" fill="#6f9bf2"/>
 <text x="42" y="126.5" font-size="12.5" font-weight="600" fill="#e9e9e7">认识芯片</text>
@@ -47,34 +47,42 @@
 <text x="555.8" y="234.2" font-size="11.5" fill="#e9e9e7">RISC-V 规范库</text>
 <circle cx="31" cy="284.0" r="3.5" fill="#e8913a"/>
 <text x="42" y="288.5" font-size="12.5" font-weight="600" fill="#e9e9e7">处理器设计</text>
-<rect x="188.0" y="270" width="122.2" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<rect x="188.0" y="270" width="90.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
 <text x="203.0" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">1</text>
-<text x="216.0" y="288.2" font-size="11.5" fill="#e9e9e7">basic_verilog</text>
-<rect x="318.2" y="270" width="86.0" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
-<circle cx="333.2" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
-<text x="333.2" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">2</text>
-<text x="346.2" y="288.2" font-size="11.5" fill="#e9e9e7">一生一芯</text>
-<rect x="412.2" y="270" width="96.9" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
-<circle cx="427.2" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
-<text x="427.2" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">3</text>
-<text x="440.2" y="288.2" font-size="11.5" fill="#e9e9e7">xv6-riscv</text>
-<rect x="517.2" y="270" width="128.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
-<circle cx="532.2" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
-<text x="532.2" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">4</text>
-<text x="545.2" y="288.2" font-size="11.5" fill="#e9e9e7">xv6-riscv Book</text>
-<rect x="653.7" y="270" width="113.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
-<circle cx="668.7" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
-<text x="668.7" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">5</text>
-<text x="681.7" y="288.2" font-size="11.5" fill="#e9e9e7">RVV 1.0 指南</text>
-<rect x="775.3" y="270" width="84.3" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
-<circle cx="790.3" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
-<text x="790.3" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">6</text>
-<text x="803.3" y="288.2" font-size="11.5" fill="#e9e9e7">NEORV32</text>
-<rect x="188.0" y="308" width="132.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<text x="216.0" y="288.2" font-size="11.5" fill="#e9e9e7">fpga4fun</text>
+<rect x="286.6" y="270" width="122.2" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="301.6" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="301.6" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">2</text>
+<text x="314.6" y="288.2" font-size="11.5" fill="#e9e9e7">basic_verilog</text>
+<rect x="416.8" y="270" width="86.0" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="431.8" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="431.8" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">3</text>
+<text x="444.8" y="288.2" font-size="11.5" fill="#e9e9e7">一生一芯</text>
+<rect x="510.8" y="270" width="96.9" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="525.8" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="525.8" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">4</text>
+<text x="538.8" y="288.2" font-size="11.5" fill="#e9e9e7">xv6-riscv</text>
+<rect x="615.8" y="270" width="128.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="630.8" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="630.8" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">5</text>
+<text x="643.8" y="288.2" font-size="11.5" fill="#e9e9e7">xv6-riscv Book</text>
+<rect x="752.3" y="270" width="113.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="767.3" cy="284.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="767.3" y="287.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">6</text>
+<text x="780.3" y="288.2" font-size="11.5" fill="#e9e9e7">RVV 1.0 指南</text>
+<rect x="188.0" y="308" width="84.3" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
 <circle cx="203.0" cy="322.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
 <text x="203.0" y="325.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">7</text>
-<text x="216.0" y="326.2" font-size="11.5" fill="#e9e9e7">XUANTIE-RV 玄铁</text>
+<text x="216.0" y="326.2" font-size="11.5" fill="#e9e9e7">NEORV32</text>
+<rect x="280.3" y="308" width="132.6" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="295.3" cy="322.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="295.3" y="325.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">8</text>
+<text x="308.3" y="326.2" font-size="11.5" fill="#e9e9e7">XUANTIE-RV 玄铁</text>
+<rect x="420.8" y="308" width="96.9" height="28" rx="14" fill="#1b1b1d" stroke="#e8913a" stroke-opacity="0.45"/>
+<circle cx="435.8" cy="322.0" r="7.5" fill="#e8913a" fill-opacity="0.16"/>
+<text x="435.8" y="325.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#e8913a">9</text>
+<text x="448.8" y="326.2" font-size="11.5" fill="#e9e9e7">OpenCores</text>
 <circle cx="31" cy="376.0" r="3.5" fill="#ff7b72"/>
 <text x="42" y="380.5" font-size="12.5" font-weight="600" fill="#e9e9e7">AI 芯片与 GPU</text>
 <rect x="188.0" y="362" width="179.2" height="28" rx="14" fill="#1b1b1d" stroke="#ff7b72" stroke-opacity="0.45"/>
@@ -99,10 +107,14 @@
 <circle cx="203.0" cy="430.0" r="7.5" fill="#4ec9a0" fill-opacity="0.16"/>
 <text x="203.0" y="433.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4ec9a0">1</text>
 <text x="216.0" y="434.2" font-size="11.5" fill="#e9e9e7">wave-mcp</text>
-<rect x="286.6" y="416" width="174.6" height="28" rx="14" fill="#1b1b1d" stroke="#4ec9a0" stroke-opacity="0.45"/>
+<rect x="286.6" y="416" width="90.6" height="28" rx="14" fill="#1b1b1d" stroke="#4ec9a0" stroke-opacity="0.45"/>
 <circle cx="301.6" cy="430.0" r="7.5" fill="#4ec9a0" fill-opacity="0.16"/>
 <text x="301.6" y="433.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4ec9a0">2</text>
-<text x="314.6" y="434.2" font-size="11.5" fill="#e9e9e7">HiEq · Layout 裸片图库</text>
+<text x="314.6" y="434.2" font-size="11.5" fill="#e9e9e7">WaveDrom</text>
+<rect x="385.2" y="416" width="174.6" height="28" rx="14" fill="#1b1b1d" stroke="#4ec9a0" stroke-opacity="0.45"/>
+<circle cx="400.2" cy="430.0" r="7.5" fill="#4ec9a0" fill-opacity="0.16"/>
+<text x="400.2" y="433.6" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4ec9a0">3</text>
+<text x="413.2" y="434.2" font-size="11.5" fill="#e9e9e7">HiEq · Layout 裸片图库</text>
 <circle cx="31" cy="484.0" r="3.5" fill="#f778ba"/>
 <text x="42" y="488.5" font-size="12.5" font-weight="600" fill="#e9e9e7">周边知识</text>
 <rect x="188.0" y="470" width="164.8" height="28" rx="14" fill="#1b1b1d" stroke="#f778ba" stroke-opacity="0.45"/>
