@@ -82,6 +82,7 @@ ROADMAP = [
         "0-Resources/6-Industry-Standards/riscv-specifications-library.md",
     ]},
     {"track": "处理器设计", "items": [
+        "0-Resources/4-OpenSource-Projects/basic-verilog.md",
         "0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md",
         "0-Resources/5-Courses-Tutorials/xv6-riscv.md",
         "0-Resources/5-Courses-Tutorials/xv6-riscv-book.md",
@@ -385,6 +386,7 @@ SKILLTREE = {
     "branches": [
         {"name": "数字设计", "skills": [
             {"name": "RTL / HDL", "items": [
+                "0-Resources/4-OpenSource-Projects/basic-verilog.md",
                 "0-Resources/4-OpenSource-Projects/neorv32.md",
                 "0-Resources/4-OpenSource-Projects/xuantie-rv.md"]},
             {"name": "RISC-V 实现", "items": [

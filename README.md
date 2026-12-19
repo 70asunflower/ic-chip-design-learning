@@ -50,7 +50,7 @@
 
 **数字设计**
 
-- RTL / HDL — [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) · [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md)
+- RTL / HDL — [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) · [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) · [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md)
 - RISC-V 实现 — [一生一芯（One Student One Chip）](0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md) · [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) · [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md)
 - 向量扩展 RVV — [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md)
 
@@ -98,7 +98,7 @@
   <a href="https://70asunflower.github.io/ic-chip-design-learning/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-      <img src="assets/roadmap-light.svg" width="900" alt="学习地图：按学习顺序分轨列出全部 18 份资源">
+      <img src="assets/roadmap-light.svg" width="900" alt="学习地图：按学习顺序分轨列出全部资源">
     </picture>
   </a>
 </p>
@@ -124,6 +124,7 @@
 
 **4. 处理器设计**
 
+- [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) — pConst 的 Verilog/SystemVerilog 可综合模块集：FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，带例化模板与 testbench
 - [一生一芯（One Student One Chip）](0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md) — 中科院计算所 RISC-V 处理器芯片全流程设计培养计划，免费流片
 - [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) — MIT PDOS 出品的 RISC-V 教学操作系统，Unix v6 的 ANSI C 重实现，配套 6.1810 课程，10.8k 星
 - [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md) — Russ Cox 等著的操作系统教材，逐章拆解 xv6-riscv 源码，MIT 6.828/6.1810 指定用书，在线免费读
@@ -191,6 +192,7 @@
 - [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) — MoonshotAI：Kimi-K3 全流程设计的推理芯片 RTL（KDA 线性注意力 + MLA + MoE，int4），带完整仿真与综合流程
 - [HiEq · Layout 裸片图库](0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md) — 222 张处理器 die shot（25 家厂商、标注工艺节点），在线浏览与原图下载
 - [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md) — Google 开源的 RISC-V NPU IP：标量+向量(RVV 1.0)+矩阵三核，Apache 2.0，面向毫瓦级 always-on 边缘 AI，含 MLIR/IREE 工具链
+- [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) — pConst 的 Verilog/SystemVerilog 可综合模块集：FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，带例化模板与 testbench
 - [📄 Open Source Projects Index](0-Resources/4-OpenSource-Projects/README.md)
 
 </details>
@@ -417,6 +419,7 @@ ic-chip-design-learning/
 
 | Date       | Content                                       |
 |------------|-----------------------------------------------|
+| 2026-12-19 | Added basic_verilog — pConst 的 Verilog/SystemVerilog 可综合模块集（FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，CC BY-SA 4.0） |
 | 2026-12-07 | Added Coral NPU — Google 开源 RISC-V NPU IP（标量+向量 RVV 1.0+矩阵三核，Apache 2.0，含 MLIR/IREE 工具链） |
 | 2026-11-20 | Added RISC-V 规范库 — RISC-V International 官方批准规范汇总站（ISA/Profiles/平台/软件，HTML+PDF），填补 6-Industry-Standards 分类 |
 | 2026-11-19 | Added xv6-riscv + xv6-riscv Book — MIT 6.1810 教学操作系统源码与配套教材（Unix v6 的 RISC-V 重实现） |
