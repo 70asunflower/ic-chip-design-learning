@@ -48,6 +48,11 @@ Quick-lookup index for all collected resources.
 | [RISC-V Vector Primer (RVV 1.0 指南)](5-Courses-Tutorials/riscv-vector-primer.md) | `#risc-v #vector #computer-architecture #compiler #kernel #ai` | 2026-08-23 |
 | [xv6-riscv Book（教学操作系统教材）](5-Courses-Tutorials/xv6-riscv-book.md) | `#risc-v #operating-system #book #education #mit` | 2026-11-19 |
 | [xv6-riscv（MIT 教学操作系统）](5-Courses-Tutorials/xv6-riscv.md) | `#risc-v #operating-system #teaching #c #open-source #mit` | 2026-11-19 |
+| [ASIC-World Verilog Tutorial（经典 Verilog 教程）](5-Courses-Tutorials/asic-world-verilog-tutorial.md) | `#verilog #tutorial #reference #education` | 2026-12-19 |
+| [ChipVerify SystemVerilog Tutorial](5-Courses-Tutorials/chipverify-systemverilog-tutorial.md) | `#systemverilog #tutorial #verification #education` | 2026-12-19 |
+| [EDA Playground（SystemVerilog 综合练习 v4.2）](5-Courses-Tutorials/eda-playground-sv-exercises.md) | `#systemverilog #practice #simulation #tutorial` | 2026-12-19 |
+| [HDLBits（Verilog 在线刷题）](5-Courses-Tutorials/hdlbits.md) | `#verilog #online-judge #practice #education` | 2026-12-19 |
+| [USTC VLab Verilog OJ（中科大 Verilog 在线评测）](5-Courses-Tutorials/ustc-verilog-oj.md) | `#verilog #online-judge #practice #education #chinese` | 2026-12-19 |
 | [fpga4fun（FPGA 实战教程站）](5-Courses-Tutorials/fpga4fun.md) | `#fpga #verilog #tutorial #education #beginner` | 2026-12-19 |
 
 ## Industry Standards

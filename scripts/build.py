@@ -81,6 +81,13 @@ ROADMAP = [
         "0-Resources/2-Papers/computer-architecture-forest-guide.md",
         "0-Resources/6-Industry-Standards/riscv-specifications-library.md",
     ]},
+    {"track": "Verilog 入门与刷题", "items": [
+        "0-Resources/5-Courses-Tutorials/asic-world-verilog-tutorial.md",
+        "0-Resources/5-Courses-Tutorials/ustc-verilog-oj.md",
+        "0-Resources/5-Courses-Tutorials/hdlbits.md",
+        "0-Resources/5-Courses-Tutorials/chipverify-systemverilog-tutorial.md",
+        "0-Resources/5-Courses-Tutorials/eda-playground-sv-exercises.md",
+    ]},
     {"track": "处理器设计", "items": [
         "0-Resources/5-Courses-Tutorials/fpga4fun.md",
         "0-Resources/4-OpenSource-Projects/basic-verilog.md",
@@ -394,6 +401,13 @@ SKILLTREE = {
                 "0-Resources/4-OpenSource-Projects/opencores.md",
                 "0-Resources/4-OpenSource-Projects/neorv32.md",
                 "0-Resources/4-OpenSource-Projects/xuantie-rv.md"]},
+            {"name": "Verilog / SV 教程", "items": [
+                "0-Resources/5-Courses-Tutorials/asic-world-verilog-tutorial.md",
+                "0-Resources/5-Courses-Tutorials/chipverify-systemverilog-tutorial.md"]},
+            {"name": "在线刷题 / OJ", "items": [
+                "0-Resources/5-Courses-Tutorials/ustc-verilog-oj.md",
+                "0-Resources/5-Courses-Tutorials/hdlbits.md",
+                "0-Resources/5-Courses-Tutorials/eda-playground-sv-exercises.md"]},
             {"name": "RISC-V 实现", "items": [
                 "0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md",
                 "0-Resources/5-Courses-Tutorials/xv6-riscv.md",

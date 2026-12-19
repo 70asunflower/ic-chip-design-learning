@@ -51,6 +51,8 @@
 **数字设计**
 
 - RTL / HDL — [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) · [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) · [OpenCores（开源 gateware IP 核社区）](0-Resources/4-OpenSource-Projects/opencores.md) · [NEORV32](0-Resources/4-OpenSource-Projects/neorv32.md) · [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md)
+- Verilog / SV 教程 — [ASIC-World Verilog Tutorial（经典 Verilog 教程）](0-Resources/5-Courses-Tutorials/asic-world-verilog-tutorial.md) · [ChipVerify SystemVerilog Tutorial](0-Resources/5-Courses-Tutorials/chipverify-systemverilog-tutorial.md)
+- 在线刷题 / OJ — [USTC VLab Verilog OJ（中科大 Verilog 在线评测）](0-Resources/5-Courses-Tutorials/ustc-verilog-oj.md) · [HDLBits（Verilog 在线刷题）](0-Resources/5-Courses-Tutorials/hdlbits.md) · [EDA Playground（SystemVerilog 综合练习 v4.2）](0-Resources/5-Courses-Tutorials/eda-playground-sv-exercises.md)
 - RISC-V 实现 — [一生一芯（One Student One Chip）](0-Resources/5-Courses-Tutorials/ysyx-one-student-one-chip.md) · [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) · [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md)
 - 向量扩展 RVV — [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md)
 
@@ -123,7 +125,15 @@
 - [计算机体系结构「森林导览」](0-Resources/2-Papers/computer-architecture-forest-guide.md) — 87页研一综述：从通用处理器到 LLM/Tansformer 加速、Chiplet、神经形态/量子/光子，附PDF
 - [RISC-V 规范库（Ratified Specifications Library）](0-Resources/6-Industry-Standards/riscv-specifications-library.md) — RISC-V International 官方规范库，ISA/配置集/平台/软件全部批准规范 HTML+PDF 一站式查阅
 
-**4. 处理器设计**
+**4. Verilog 入门与刷题**
+
+- [ASIC-World Verilog Tutorial（经典 Verilog 教程）](0-Resources/5-Courses-Tutorials/asic-world-verilog-tutorial.md) — 老牌 ASIC-World 的 Verilog 教程：从一天入门到行为级/综合/PLI，示例均用 Icarus Verilog 仿真验证过
+- [USTC VLab Verilog OJ（中科大 Verilog 在线评测）](0-Resources/5-Courses-Tutorials/ustc-verilog-oj.md) — 中科大 VLab 的 Verilog 在线评测题库：70 道题覆盖组合/时序逻辑，浏览器写代码提交，自动仿真判题
+- [HDLBits（Verilog 在线刷题）](0-Resources/5-Courses-Tutorials/hdlbits.md) — 经典 Verilog 在线练习：约 180 道小题覆盖语法、组合/时序逻辑、FSM 与验证思路，提交即仿真判对错
+- [ChipVerify SystemVerilog Tutorial](0-Resources/5-Courses-Tutorials/chipverify-systemverilog-tutorial.md) — ChipVerify 的 SystemVerilog 教程：从设计侧 always_ff/enum/struct 到验证侧 class/约束/覆盖率/断言，带小练习
+- [EDA Playground（SystemVerilog 综合练习 v4.2）](0-Resources/5-Courses-Tutorials/eda-playground-sv-exercises.md) — Doulos 整理的 SystemVerilog 综合练习 v4.2：20 道题 + 20 份答案，全是 EDA Playground 在线仿真链接，打开即可跑
+
+**5. 处理器设计**
 
 - [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) — 动手向 FPGA 教程站：从点亮 LED 到 PCI Express，几十个 Verilog 实战项目（VGA/DDS/SDRAM/软核 CPU）
 - [basic_verilog（Verilog/SystemVerilog 可综合模块集）](0-Resources/4-OpenSource-Projects/basic-verilog.md) — pConst 的 Verilog/SystemVerilog 可综合模块集：FIFO/UART/SPI/CDC 等 68 个常用 RTL 模块，带例化模板与 testbench
@@ -135,20 +145,20 @@
 - [XUANTIE-RV 玄铁](0-Resources/4-OpenSource-Projects/xuantie-rv.md) — 达摩院 RISC-V 开源生态，OpenC910/C906/E906 + wujian100 SoC
 - [OpenCores（开源 gateware IP 核社区）](0-Resources/4-OpenSource-Projects/opencores.md) — 1999 年至今的开源 gateware IP 核社区：1294 个项目（I2C/Ethernet/CAN/USB 等），39 万注册用户的 IP 共享平台
 
-**5. AI 芯片与 GPU**
+**6. AI 芯片与 GPU**
 
 - [CUDA Programming Guide](0-Resources/5-Courses-Tutorials/cuda-programming-guide.md) — NVIDIA 官方 GPU 并行编程模型文档
 - [Modern GPU Programming For MLSys](0-Resources/5-Courses-Tutorials/mlc-modern-gpu-programming.md) — MLC.ai/CMU 出品：Blackwell GPU Kernel 实战（TMA/Warp Spec/FlashAttention 4）
 - [nano-kpu](0-Resources/4-OpenSource-Projects/nano-kpu.md) — MoonshotAI：Kimi-K3 全流程设计的推理芯片 RTL（KDA 线性注意力 + MLA + MoE，int4），带完整仿真与综合流程
 - [Coral NPU（Google 开源 RISC-V NPU）](0-Resources/4-OpenSource-Projects/coral-npu.md) — Google 开源的 RISC-V NPU IP：标量+向量(RVV 1.0)+矩阵三核，Apache 2.0，面向毫瓦级 always-on 边缘 AI，含 MLIR/IREE 工具链
 
-**6. 验证与工具**
+**7. 验证与工具**
 
 - [wave-mcp](0-Resources/3-EDA-Tools/wave-mcp.md) — 腾讯开源波形调试 MCP：只读波形 + RTL，给 AI Agent 37 个工具（值/X 态追踪、pass/fail diff、浏览器波形），免 License
 - [WaveDrom（在线数字时序图编辑器）](0-Resources/3-EDA-Tools/wavedrom.md) — 用 WaveJSON 文本画数字时序图 / 寄存器位域 / 逻辑原理图的开源在线编辑器，可导出 SVG，MIT 许可
 - [HiEq · Layout 裸片图库](0-Resources/4-OpenSource-Projects/hieq-dieshot-gallery.md) — 222 张处理器 die shot（25 家厂商、标注工艺节点），在线浏览与原图下载
 
-**7. 周边知识**
+**8. 周边知识**
 
 - [Linux C编程一站式学习](0-Resources/1-Books/linux-c-programming.md) — C 语言 + Linux 系统编程一站式覆盖（宋劲杉）
 <!-- BUILD:MAP:END -->
@@ -214,6 +224,11 @@
 - [RISC-V Vector Primer (RVV 1.0 指南)](0-Resources/5-Courses-Tutorials/riscv-vector-primer.md) — 面向架构师/编译器/边缘 AI 开发者的 RVV 实践指南，延伸 Matrix Extension
 - [xv6-riscv Book（教学操作系统教材）](0-Resources/5-Courses-Tutorials/xv6-riscv-book.md) — Russ Cox 等著的操作系统教材，逐章拆解 xv6-riscv 源码，MIT 6.828/6.1810 指定用书，在线免费读
 - [xv6-riscv（MIT 教学操作系统）](0-Resources/5-Courses-Tutorials/xv6-riscv.md) — MIT PDOS 出品的 RISC-V 教学操作系统，Unix v6 的 ANSI C 重实现，配套 6.1810 课程，10.8k 星
+- [ASIC-World Verilog Tutorial（经典 Verilog 教程）](0-Resources/5-Courses-Tutorials/asic-world-verilog-tutorial.md) — 老牌 ASIC-World 的 Verilog 教程：从一天入门到行为级/综合/PLI，示例均用 Icarus Verilog 仿真验证过
+- [ChipVerify SystemVerilog Tutorial](0-Resources/5-Courses-Tutorials/chipverify-systemverilog-tutorial.md) — ChipVerify 的 SystemVerilog 教程：从设计侧 always_ff/enum/struct 到验证侧 class/约束/覆盖率/断言，带小练习
+- [EDA Playground（SystemVerilog 综合练习 v4.2）](0-Resources/5-Courses-Tutorials/eda-playground-sv-exercises.md) — Doulos 整理的 SystemVerilog 综合练习 v4.2：20 道题 + 20 份答案，全是 EDA Playground 在线仿真链接，打开即可跑
+- [HDLBits（Verilog 在线刷题）](0-Resources/5-Courses-Tutorials/hdlbits.md) — 经典 Verilog 在线练习：约 180 道小题覆盖语法、组合/时序逻辑、FSM 与验证思路，提交即仿真判对错
+- [USTC VLab Verilog OJ（中科大 Verilog 在线评测）](0-Resources/5-Courses-Tutorials/ustc-verilog-oj.md) — 中科大 VLab 的 Verilog 在线评测题库：70 道题覆盖组合/时序逻辑，浏览器写代码提交，自动仿真判题
 - [fpga4fun（FPGA 实战教程站）](0-Resources/5-Courses-Tutorials/fpga4fun.md) — 动手向 FPGA 教程站：从点亮 LED 到 PCI Express，几十个 Verilog 实战项目（VGA/DDS/SDRAM/软核 CPU）
 - [📄 Courses & Tutorials Index](0-Resources/5-Courses-Tutorials/README.md)
 
@@ -426,6 +441,11 @@ ic-chip-design-learning/
 
 | Date       | Content                                       |
 |------------|-----------------------------------------------|
+| 2026-12-19 | Added USTC VLab Verilog OJ — 中科大 Verilog 在线评测（70 题，自动仿真比对波形判题） |
+| 2026-12-19 | Added HDLBits — 经典 Verilog 在线刷题（约 180 题，提交即仿真反馈） |
+| 2026-12-19 | Added ASIC-World Verilog Tutorial — 经 Icarus Verilog 验证的经典 Verilog 文字教程 |
+| 2026-12-19 | Added EDA Playground SystemVerilog Exercises v4.2 — 20 道在线练习 + 20 份答案 |
+| 2026-12-19 | Added ChipVerify SystemVerilog Tutorial — 设计 + 验证双视角的 SystemVerilog 入门系列 |
 | 2026-12-19 | Added WaveDrom — 开源在线时序图 / 寄存器位域 / 逻辑原理图编辑器（WaveJSON，MIT，3.5k★） |
 | 2026-12-19 | Added fpga4fun — 动手向 FPGA 教程站：从点灯到 PCIe 的几十个 Verilog 实战项目 |
 | 2026-12-19 | Added OpenCores — 1999 年至今的开源 gateware IP 核社区（1294 个项目、39 万注册用户） |
